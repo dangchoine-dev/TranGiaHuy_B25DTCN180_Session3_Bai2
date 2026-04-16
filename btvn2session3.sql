@@ -1,0 +1,12 @@
+CREATE DATABASE IF NOT EXISTS shopdb;
+USE shopdb;
+CREATE TABLE SHIPPERS (
+    shipperID INT PRIMARY KEY AUTO_INCREMENT,
+    shipperName VARCHAR(255),
+    phone VARCHAR(20)
+);
+INSERT INTO SHIPPERS (ShipperName, Phone)
+VALUES ('giao hang nhanh', '0901234567');
+INSERT INTO SHIPPERS (ShipperName, Phone)
+VALUES ('viettel post', '0988888888');
+SELECT * FROM SHIPPERS;
